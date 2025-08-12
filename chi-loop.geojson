@@ -1,0 +1,14 @@
+{
+  "type": "Feature",
+  "properties": { "name": "Chicago Loop (approx)" },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [[
+      [-87.6410, 41.8920],
+      [-87.6120, 41.8920],
+      [-87.6120, 41.8700],
+      [-87.6410, 41.8700],
+      [-87.6410, 41.8920]
+    ]]
+  }
+}
